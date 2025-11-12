@@ -1,16 +1,17 @@
-## Hi there 👋
+# 🎧 iPage.AI
+Turn ideas into printable art — effortlessly and creatively!
 
-<!--
-**Ipage-AI/iPage-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Overview
+iPage.AI is an AI-powered platform that transforms text descriptions or photos into printable coloring pages.  
+No design skills required — just open your browser and create.
 
-Here are some ideas to get you started:
+## Key Features
+- 📝 Text-to-Coloring-Page  
+- 📷 Photo-to-Coloring-Page  
+- 📦 Batch Generation  
+- 💼 Commercial License Included  
+- 🚫 No Registration Required  
+- 🔒 High-Quality Printable Output (PDF/PNG)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Try It
+Explore the demo at [https://www.ipage.ai/](https://www.ipage.ai/)
